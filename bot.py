@@ -38,10 +38,7 @@ def main():
     except FileNotFoundError:
         gesehen = []
     bekannt = set(gesehen)
-    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
-        senden("Test: Dein Bot kann dich erreichen.")
-        print("Testnachricht gesendet")
-
+    
     for begriff in SUCHBEGRIFFE:
         url = f"{BASIS}/s-anzeige:angebote/preis:{MIN_PREIS}:{MAX_PREIS}/{begriff}/k0"
         anzeigen = laden(url).select("[data-adid][data-href]")
