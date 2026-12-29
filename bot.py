@@ -2,7 +2,7 @@ import json, os, re, sys, time
 import requests
 from bs4 import BeautifulSoup
 
-SUCHBEGRIFFE = ["gaming-pc", "pc"]
+SUCHBEGRIFFE = ["gaming-pc", "pc", "pc-4070"]
 MIN_PREIS, MAX_PREIS = 500, 1001
 GESUCHT = re.compile(r"(?<!\d)4070(?!\d)")
 BASIS = "https://www.kleinanzeigen.de"
